@@ -1,0 +1,133 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #eef2f7;
+}
+
+.container
+{
+    width: 90%;
+    margin: auto;
+    background: white;
+}
+
+header
+{
+    background: #0b1f4b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.sm h1
+{
+    margin: 0;
+    font-size: 40px;
+    animation-name: rudra;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    letter-spacing: 1px;
+}
+
+.menu
+{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+.menu li a
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section
+{
+    margin: 20px;
+    padding: 15px;
+    background: #ffffff;
+    border-left: 4px solid #0b1f4b;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero,
+.about-hero
+{
+    text-align: center;
+    padding: 40px;
+    background: #dbeeff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-card
+{
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card
+{
+    margin: 20px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-left: 4px solid #0b1f4b;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover
+{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.course-card h2
+{
+    color: #0b1f4b;
+    margin-bottom: 8px;
+}
+
+section:hover,
+.about-hero:hover,
+.about-card:hover
+{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+footer
+{
+    background: #0b1f4b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@keyframes rudra
+{
+    0%
+    {
+        opacity: 0.7;
+        transform: translateY(-4px) scale(0.98);
+    }
+
+    50%
+    {
+        opacity: 1;
+        transform: translateY(0px) scale(1.02);
+    }
+
+    100%
+    {
+        opacity: 0.9;
+        transform: translateY(4px) scale(1);
+    }
+}
